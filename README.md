@@ -39,3 +39,7 @@ Turn one approved composition into a seamless multi-image post.
 Exports an image or an approved website design (including a Stitch screen) as consecutive vertical slices, with a master, ordered PNGs, a preview, a ZIP, and pixel-level verification that the slices reconstruct the original.
 
 Setup and usage details are in the skill's [instructions](skills/panoramic-carousel/SKILL.md).
+
+### Install
+
+Run [`scripts/link-skills.sh`](scripts/link-skills.sh) to symlink every skill into `~/.agents/skills` and from there into the global skills directories for Claude Code, Codex, Cursor, and Antigravity. Edits in this repo reach every agent immediately; rerun the script after adding a skill.
