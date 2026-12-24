@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Direction"
+  short_description: "Explore distinct visual directions before building"
+  default_prompt: "Use $creative-direction to explore distinct visual directions from real references before building."

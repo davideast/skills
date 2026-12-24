@@ -30,6 +30,14 @@ Breaks down the art style of supplied images like an art teacher: traditional vo
 
 Usage details are in the skill's [instructions](skills/art-research/SKILL.md).
 
+#### [creative-direction](skills/creative-direction/)
+
+See genuinely different directions before you commit to one.
+
+A workflow for finding a visual identity or escaping a run of same-looking results. It studies real references, develops each direction independently, reviews the results by what is actually visible, and applies feedback narrowly so the parts that work survive revision.
+
+Usage details are in the skill's [instructions](skills/creative-direction/SKILL.md).
+
 ### Social
 
 #### [panoramic-carousel](skills/panoramic-carousel/)
