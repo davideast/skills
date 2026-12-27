@@ -1,0 +1,4 @@
+interface:
+  display_name: "Semantic Compression"
+  short_description: "Keep the decisive facts, actions, and next steps"
+  default_prompt: "Use $semantic-compression to give me a Standard summary with the decision, my actions, and next steps."
