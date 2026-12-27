@@ -48,6 +48,14 @@ Exports an image or an approved website design (including a Stitch screen) as co
 
 Setup and usage details are in the skill's [instructions](skills/panoramic-carousel/SKILL.md).
 
+### Communication
+
+#### [semantic-compression](skills/semantic-compression/)
+
+Keep the facts that change a decision and end with actions and next steps. Choose Brief, Standard (default), or Deep dive.
+
+Usage details are in the skill's [instructions](skills/semantic-compression/SKILL.md).
+
 ### Install
 
 Run [`scripts/link-skills.sh`](scripts/link-skills.sh) to symlink every skill into `~/.agents/skills` and from there into the global skills directories for Claude Code, Codex, Cursor, and Antigravity. Edits in this repo reach every agent immediately; rerun the script after adding a skill.
