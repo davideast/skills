@@ -15,11 +15,9 @@ Make the shortest response that would let the reader make the same informed deci
 
 Use **Standard** unless the user requests another level or specifies a length. Treat word counts as guides for the whole response, including the closing block. Finish early when the answer is simple.
 
-| Level | Keep |
-| --- | --- |
-| **Brief** | Usually under 100 words. Give the result, the decisive reason or risk, and the action block. Include a direct link when there is a deliverable. |
-| **Standard** | Usually 150–300 words for a review. Lead with the outcome, show the strongest evidence, explain the meaningful tradeoffs, and close with the action block. |
-| **Deep dive** | Start with the same short answer. Expand the parts that could change the decision with rationale, alternatives, evidence, and limitations. Put the action block last. |
+- **Brief:** Usually under 100 words. Give the result, the decisive reason or risk, and the action block. Include a direct link when there is a deliverable.
+- **Standard:** Usually 150–300 words for a review. Lead with the outcome, show the strongest evidence, explain the meaningful tradeoffs, and close with the action block.
+- **Deep dive:** Start with the same short answer. Expand the parts that could change the decision with rationale, alternatives, evidence, and limitations. Put the action block last.
 
 ## Compress around the decision
 
@@ -28,6 +26,7 @@ Use **Standard** unless the user requests another level or specifies a length. T
 3. **Spend detail unevenly.** Give space to the differences that could reverse a recommendation. Collapse routine process, generic praise, and repeated descriptions. For several options, use stable names and one comparable distinction per option.
 4. **Protect meaning.** Keep consequential numbers, deadlines, constraints, disagreements, exceptions, uncertainty, and failed or missing checks. Distinguish observed results from predictions and proposed actions from completed work. Keep required citations beside the claims they support.
 5. **Reveal detail progressively.** Link to existing evidence or supporting documents. Include essential caveats in the response so opening a link is optional for the decision.
+6. **Keep the surface calm.** Write in short plain-prose paragraphs rather than Markdown tables, nested lists, or bold lead-in bullet stacks. Use a list only when the reader must pick or run discrete steps (at most three or four short items). Reserve backticks for literal commands, flags, and exact paths the reader might copy; refer to tools, branches, versions, and files in ordinary text or bare links.
 
 Do a final check. Would restoring any omitted fact change the reader's choice, confidence, or next action? Restore it. Could they act from the closing block alone? Replace vague references with the specific option, owner, or deliverable.
 
@@ -45,7 +44,7 @@ Use this as the final section of the user-facing response. Keep it out of copy i
 **Next** — Say who does what next and what it depends on.
 ```
 
-Omit the recommendation when there is no real choice. For multiple decisions, number only the independent ones. Offer a one-line reply when it saves effort. Never ask for approval already given or promise future work that has not been arranged. When the work is complete, say so and stop after the block.
+Omit the recommendation when there is no real choice. For multiple decisions, prefer a single sentence listing the choices inline; number them only when they are truly independent and harder to scan in prose. Offer a one-line reply when it saves effort. Never ask for approval already given or promise future work that has not been arranged. When the work is complete, say so and stop after the block.
 
 ## Example with a decision
 
